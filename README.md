@@ -13,6 +13,15 @@ then lets you compare your AC against others on a shared dashboard.
 
 The name comes from *tremor* + *via* — "the path through the vibration."
 
+### What you need
+
+- A **Midea Portasplit** air conditioner with the Wi-Fi module set up.
+- The AC and your phone on the **same Wi-Fi network** — Tremvia finds the unit on
+  the local network and drives it through its states automatically (no cloud, no
+  remote control needed).
+- An Android phone (see requirements below) that you can lay flat on the indoor
+  unit during the test.
+
 ### Download & install
 
 1. Download **[Tremvia.apk](Tremvia.apk)**.
@@ -52,6 +61,15 @@ Kompressorstufen ist — und lässt dich deine Anlage auf einem gemeinsamen Dash
 mit anderen vergleichen.
 
 Der Name kommt von *tremor* + *via* — „der Weg durch die Schwingung".
+
+### Was du brauchst
+
+- Eine **Midea Portasplit** Klimaanlage mit eingerichtetem **WLAN-Modul**.
+- Anlage und Handy im **selben WLAN** — Tremvia findet die Anlage im lokalen Netz
+  und steuert sie automatisch durch ihre Stufen (keine Cloud, keine Fernbedienung
+  nötig).
+- Ein Android-Handy (Voraussetzungen siehe unten), das du während des Tests flach
+  auf das Innengerät legen kannst.
 
 ### Herunterladen & installieren
 
