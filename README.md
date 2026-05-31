@@ -1,5 +1,11 @@
 # Tremvia
 
+*[English](#english) · [Deutsch](#deutsch)*
+
+---
+
+## English
+
 **Tremvia** turns an Android phone into a vibration and noise meter for air
 conditioners. Lay the phone on the unit, run a guided test, and Tremvia measures
 how much the unit shakes and how loud it is across its fan and compressor states —
@@ -7,7 +13,7 @@ then lets you compare your AC against others on a shared dashboard.
 
 The name comes from *tremor* + *via* — "the path through the vibration."
 
-## Download & install
+### Download & install
 
 1. Download **[Tremvia.apk](Tremvia.apk)**.
 2. On your phone, open the file (Files app → Downloads) and tap **Install**.
@@ -17,7 +23,7 @@ The name comes from *tremor* + *via* — "the path through the vibration."
 **Requirements:** Android 8.0 (API 26) or newer. Grants a microphone permission
 (used for the noise measurement); motion sensors need no permission.
 
-## What it measures
+### What it measures
 
 - **Vibration** — RMS of the raw accelerometer in mg (milli-m/s²) plus the
   dominant frequency (FFT).
@@ -29,8 +35,49 @@ The name comes from *tremor* + *via* — "the path through the vibration."
 The app guides you through a baseline plus a fan/compressor sweep, shows a live
 readout and spectrogram, and can upload the results for comparison.
 
-## Notes
+### Notes
 
 - Sound levels are **uncalibrated** — for relative comparison only. Results depend
   on phone placement and the device's sensors; treat the numbers as indicative.
-- This repository contains only the installable app. 
+- This repository contains only the installable app.
+
+---
+
+## Deutsch
+
+**Tremvia** macht aus einem Android-Handy ein Mess­gerät für Vibration und Geräusch
+von Klimaanlagen. Lege das Handy auf das Gerät, starte einen geführten Test, und
+Tremvia misst, wie stark die Anlage vibriert und wie laut sie über ihre Lüfter- und
+Kompressorstufen ist — und lässt dich deine Anlage auf einem gemeinsamen Dashboard
+mit anderen vergleichen.
+
+Der Name kommt von *tremor* + *via* — „der Weg durch die Schwingung".
+
+### Herunterladen & installieren
+
+1. **[Tremvia.apk](Tremvia.apk)** herunterladen.
+2. Am Handy die Datei öffnen (Dateimanager → Download) und auf **Installieren** tippen.
+3. Falls gefragt: Installation aus dieser Quelle erlauben („unbekannte Quellen").
+4. **Tremvia** öffnen und dem geführten Test folgen.
+
+**Voraussetzungen:** Android 8.0 (API 26) oder neuer. Fragt eine Mikrofon­berechtigung
+ab (für die Geräusch­messung); die Bewegungssensoren brauchen keine Berechtigung.
+
+### Was gemessen wird
+
+- **Vibration** — RMS des rohen Beschleunigungssensors in mg (milli-m/s²) plus die
+  dominante Frequenz (FFT).
+- **Geräusch** — relativer Schallpegel (dBFS) und ein Live-Spektrogramm mit
+  logarithmischer Frequenzachse (20 Hz – 15 kHz).
+- **Kompressor-Signatur** — über das Magnetometer, um Kompressordrehzahl von der
+  Lüfterstufe zu unterscheiden.
+
+Die App führt dich durch eine Grundmessung plus einen Lüfter-/Kompressor-Durchlauf,
+zeigt Live-Werte und Spektrogramm und kann die Ergebnisse zum Vergleich hochladen.
+
+### Hinweise
+
+- Schallpegel sind **nicht kalibriert** — nur für den relativen Vergleich. Die
+  Ergebnisse hängen von der Platzierung des Handys und seinen Sensoren ab; verstehe
+  die Werte als Anhaltspunkt, nicht als absolute Größe.
+- Dieses Repository enthält nur die installierbare App.
