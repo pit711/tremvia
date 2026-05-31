@@ -6,10 +6,15 @@
 
 ## English
 
-**Tremvia** turns an Android phone into a vibration and noise meter for air
-conditioners. Lay the phone on the unit, run a guided test, and Tremvia measures
-how much the unit shakes and how loud it is across its fan and compressor states —
-then lets you compare your AC against others on a shared dashboard.
+**Tremvia** turns an Android phone into a vibration and noise meter **specifically
+for the Midea Portasplit air conditioner**. Lay the phone on the unit, run a guided
+test, and Tremvia measures how much the unit shakes and how loud it is across its
+fan and compressor states — then lets you compare your Portasplit against others on
+a shared dashboard.
+
+It is built for this one model: the guided test, the automatic LAN control, and the
+measurement steps are all tailored to the Midea Portasplit and are not meant for
+other air conditioners.
 
 The name comes from *tremor* + *via* — "the path through the vibration."
 
@@ -55,10 +60,14 @@ readout and spectrogram, and can upload the results for comparison.
 ## Deutsch
 
 **Tremvia** macht aus einem Android-Handy ein Mess­gerät für Vibration und Geräusch
-von Klimaanlagen. Lege das Handy auf das Gerät, starte einen geführten Test, und
-Tremvia misst, wie stark die Anlage vibriert und wie laut sie über ihre Lüfter- und
-Kompressorstufen ist — und lässt dich deine Anlage auf einem gemeinsamen Dashboard
-mit anderen vergleichen.
+**speziell für die Midea Portasplit Klimaanlage**. Lege das Handy auf das Gerät,
+starte einen geführten Test, und Tremvia misst, wie stark die Anlage vibriert und
+wie laut sie über ihre Lüfter- und Kompressorstufen ist — und lässt dich deine
+Portasplit auf einem gemeinsamen Dashboard mit anderen vergleichen.
+
+Die App ist genau für dieses eine Modell gemacht: der geführte Test, die
+automatische LAN-Steuerung und die Messschritte sind auf die Midea Portasplit
+zugeschnitten und nicht für andere Klimaanlagen gedacht.
 
 Der Name kommt von *tremor* + *via* — „der Weg durch die Schwingung".
 
