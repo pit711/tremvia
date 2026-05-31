@@ -1,5 +1,11 @@
 # Tremvia
 
+<p align="center">
+  <img src="docs/live.png" alt="Live measurement" width="30%">
+  <img src="docs/report.png" alt="Analysis report" width="30%">
+  <img src="docs/dashboard.png" alt="Comparison dashboard" width="30%">
+</p>
+
 *[English](#english) · [Deutsch](#deutsch)*
 
 ---
