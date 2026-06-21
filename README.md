@@ -1,5 +1,8 @@
 # Tremvia
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
+[![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
+
 <p align="center">
   <img src="docs/live.png" alt="Live measurement" width="30%">
   <img src="docs/report.png" alt="Analysis report" width="30%">
@@ -61,6 +64,13 @@ readout and spectrogram, and can upload the results for comparison.
   on phone placement and the device's sensors; treat the numbers as indicative.
 - This repository contains only the installable app.
 
+### Support development
+
+Tremvia is free and ad-free. If it helps you, a small tip keeps it going:
+
+- ☕ **Ko-fi:** https://ko-fi.com/711it
+- 💸 **PayPal:** https://paypal.me/711IT
+
 ---
 
 ## Deutsch
@@ -114,3 +124,11 @@ zeigt Live-Werte und Spektrogramm und kann die Ergebnisse zum Vergleich hochlade
   Ergebnisse hängen von der Platzierung des Handys und seinen Sensoren ab; verstehe
   die Werte als Anhaltspunkt, nicht als absolute Größe.
 - Dieses Repository enthält nur die installierbare App.
+
+### Unterstützen
+
+Tremvia ist kostenlos und werbefrei. Wenn es dir hilft, hält ein kleines
+Trinkgeld es am Leben:
+
+- ☕ **Ko-fi:** https://ko-fi.com/711it
+- 💸 **PayPal:** https://paypal.me/711IT
