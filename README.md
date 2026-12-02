@@ -66,8 +66,8 @@ readout and spectrogram, and can upload the results for comparison.
 
 Tremvia is free and ad-free. Tips:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ---
 
@@ -125,5 +125,5 @@ zeigt Live-Werte und Spektrogramm und kann die Ergebnisse zum Vergleich hochlade
 
 Tremvia ist kostenlos und werbefrei. Trinkgeld:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
