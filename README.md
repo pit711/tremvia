@@ -21,13 +21,11 @@ test, and Tremvia measures how much the unit shakes and how loud it is across it
 fan and compressor states — then lets you compare your Portasplit against others on
 a shared dashboard.
 
-It is built for this one model: the guided test, the automatic LAN control, and the
-measurement steps are all tailored to the Midea Portasplit and are not meant for
+The guided test, the automatic LAN control, and the
+measurement steps are tailored to the Midea Portasplit and are not meant for
 other air conditioners.
 
-The name comes from *tremor* + *via* — "the path through the vibration."
-
-### What you need
+### Requirements
 
 - A **Midea Portasplit** air conditioner with the Wi-Fi module set up.
 - The AC and your phone on the **same Wi-Fi network** — Tremvia finds the unit on
@@ -46,7 +44,7 @@ The name comes from *tremor* + *via* — "the path through the vibration."
 **Requirements:** Android 8.0 (API 26) or newer. Grants a microphone permission
 (used for the noise measurement); motion sensors need no permission.
 
-### What it measures
+### Measurements
 
 - **Vibration** — RMS of the raw accelerometer in mg (milli-m/s²) plus the
   dominant frequency (FFT).
@@ -64,9 +62,9 @@ readout and spectrogram, and can upload the results for comparison.
   on phone placement and the device's sensors; treat the numbers as indicative.
 - This repository contains only the installable app.
 
-### Support development
+### Support
 
-Tremvia is free and ad-free. If it helps you, a small tip keeps it going:
+Tremvia is free and ad-free. Tips:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
@@ -81,13 +79,11 @@ starte einen geführten Test, und Tremvia misst, wie stark die Anlage vibriert u
 wie laut sie über ihre Lüfter- und Kompressorstufen ist — und lässt dich deine
 Portasplit auf einem gemeinsamen Dashboard mit anderen vergleichen.
 
-Die App ist genau für dieses eine Modell gemacht: der geführte Test, die
+Der geführte Test, die
 automatische LAN-Steuerung und die Messschritte sind auf die Midea Portasplit
 zugeschnitten und nicht für andere Klimaanlagen gedacht.
 
-Der Name kommt von *tremor* + *via* — „der Weg durch die Schwingung".
-
-### Was du brauchst
+### Voraussetzungen
 
 - Eine **Midea Portasplit** Klimaanlage mit eingerichtetem **WLAN-Modul**.
 - Anlage und Handy im **selben WLAN** — Tremvia findet die Anlage im lokalen Netz
@@ -106,7 +102,7 @@ Der Name kommt von *tremor* + *via* — „der Weg durch die Schwingung".
 **Voraussetzungen:** Android 8.0 (API 26) oder neuer. Fragt eine Mikrofon­berechtigung
 ab (für die Geräusch­messung); die Bewegungssensoren brauchen keine Berechtigung.
 
-### Was gemessen wird
+### Messgrößen
 
 - **Vibration** — RMS des rohen Beschleunigungssensors in mg (milli-m/s²) plus die
   dominante Frequenz (FFT).
@@ -125,10 +121,9 @@ zeigt Live-Werte und Spektrogramm und kann die Ergebnisse zum Vergleich hochlade
   die Werte als Anhaltspunkt, nicht als absolute Größe.
 - Dieses Repository enthält nur die installierbare App.
 
-### Unterstützen
+### Unterstützung
 
-Tremvia ist kostenlos und werbefrei. Wenn es dir hilft, hält ein kleines
-Trinkgeld es am Leben:
+Tremvia ist kostenlos und werbefrei. Trinkgeld:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
